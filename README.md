@@ -1,20 +1,21 @@
 # Saturn Amarbat
 
-CS @ University of Illinois Chicago (May 2027) — building full-stack web apps, cross-platform mobile products, and systems software. Open to **Spring 2027 SWE internships** and **May 2027 new-grad full-time roles**.
+B.S. in Computer Science at University of Illinois Chicago (Expected May 2027) — product-oriented full-stack engineering and applied AI. Open to **SWE internships** and **May 2027 new-grad roles**.
 
-[saturnmade.tech](https://saturnmade.tech) · [LinkedIn](https://www.linkedin.com/in/saturn-amarbat-tech/) · [samarb2@uic.edu](mailto:samarb2@uic.edu)
+[Portfolio](https://www.saturnmade.tech/) · [LinkedIn](https://www.linkedin.com/in/saturn-amarbat-tech/) · [Handshake](https://uic.joinhandshake.com/profiles/saturn-amarbat-tech) · [samarb2@uic.edu](mailto:samarb2@uic.edu)
 
 ## Featured Builds
 
 | Project | What It Does | Stack |
 | :--- | :--- | :--- |
-| **[StageCraft](https://github.com/saturn-amarbat/SparkHacks-26-Project-Stage-Craft-Web-App)** | Full-stack AI theatrical marketplace with semantic search (built in 24h at SparkHacks 2026) | Next.js 16, TypeScript, Supabase `pgvector`, OpenAI API |
-| **[Trials of Tempo (Mobile)](https://github.com/saturn-amarbat/Trials-Of-Tempo-The-Game-Mobile-version)** | Cross-platform Android rhythm runner with custom audio latency calibration and AdMob | Capacitor v6, JavaScript, p5.js, Kotlin/Android |
-| **[Checkers2088](https://github.com/saturn-amarbat/online-checkers)** | Client-server multiplayer checkers with server-authoritative move validation and leaderboards | Java 17, JavaFX, TCP Sockets, SQLite, JUnit 5 |
-| **[Trade Ops](https://github.com/saturn-amarbat/trade-ops)** | Headless momentum stock scanner with bull-flag detection, Discord alerts, and trade journal | Python, Alpaca API, Discord Webhooks, SQLite |
-| **[Castward](https://github.com/jignacio1299/castward)** | Outdoor runner weather-readiness mobile web app backed by 17 user research/eval sessions | React, NWS API, localStorage |
-| **[Custom Memory Allocator](https://github.com/saturn-amarbat/Personal_Project_Memory_Allocator)** | From-scratch `malloc`/`free` over a 1MB static heap with best-fit coalescing and 8-byte alignment | C, Linux, Valgrind |
+| **[Castward](https://github.com/jignacio1299/castward)** ([Demo](https://jignacio1299.github.io/castward/)) | Team-built running weather planner (Student Project Lead & Primary Implementer): user research, run controls, and whole-run forecast validation | HTML, CSS, JavaScript, Open-Meteo & NWS APIs, localStorage |
+| **[SATURNMADE](https://github.com/saturn-amarbat/personal-website)** ([Portfolio](https://www.saturnmade.tech/)) | Personal engineering portfolio: owned product direction, visual design, verification decisions, and release approval with AI-assisted engineering | Next.js, React, JavaScript, GitHub Actions, Vercel |
+| **[StageCraft](https://github.com/saturn-amarbat/SparkHacks-26-Project-Stage-Craft-Web-App)** ([Demo](https://spark-hacks-26-project-stage-craft.vercel.app/)) | Theatrical marketplace prototype from SparkHacks 2026 (primary developer): semantic inventory search, multi-turn cart ID tracking, and authenticated retrieval | Next.js, TypeScript, Supabase `pgvector`, OpenAI API |
+| **[Trials of Tempo](https://github.com/saturn-amarbat/Trials-Of-Tempo-The-Game-Mobile-version)** ([Original browser game](https://saturn-amarbat.github.io/Trials-Of-Tempo-The-Game/)) | Cross-platform rhythm game extending the team-origin ART151 browser game to Android with latency calibration and AdMob test-mode rewards | JavaScript, p5.js, Capacitor, Android |
+| **[Checkers2088](https://github.com/saturn-amarbat/online-checkers)** | Solo academic multiplayer checkers with server-authoritative move validation, in-memory live matches, SQLite player records, and JUnit rules tests | Java 17, JavaFX, TCP Sockets, SQLite, JUnit 5 |
+| **[Trade Ops](https://github.com/saturn-amarbat/trade-ops)** | Headless Python momentum stock scanner with rule-based detection, local SQLite signal journal, and Discord webhook alerts | Python, Alpaca API, Discord Webhooks, SQLite |
+| **[Custom Memory Allocator](https://github.com/saturn-amarbat/Personal_Project_Memory_Allocator)** | C `malloc`/`free` implementation over a 1 MiB static heap with best-fit scan, coalescing, and 8-byte size rounding | C |
 
 ## Core Stack
 
-`TypeScript` · `JavaScript` · `Python` · `Java` · `C/C++` · `Next.js` · `React` · `Tailwind CSS` · `Supabase (PostgreSQL + pgvector)` · `OpenAI API` · `Capacitor` · `SQLite` · `Docker` · `Linux`
+`JavaScript` · `TypeScript` · `React` · `Next.js` · `Java` · `Python` · `C/C++` · `SQL / SQLite` · `Supabase (PostgreSQL + pgvector)` · `OpenAI API` · `Capacitor` · `Git / GitHub Actions`
